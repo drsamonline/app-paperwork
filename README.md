@@ -1,5 +1,11 @@
 # Paperwork
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-paperwork — Read the notice, see what it asks for, check whether you likely qualify, then fill the form from your own answers." width="100%">
+</p>
+<!-- visual:end -->
+
 Read the notice, see what it asks for, check whether you likely qualify, fill the form from answers
 you learned once, and draft the letter — **and nothing is ever submitted for you.**
 
