@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="app-paperwork — Read the notice, see what it asks for, check whether you likely qualify, then fill the form from your own answers." width="100%">
+  <img src="assets/readme/card.svg" alt="app-paperwork: Read the notice, see what it asks for, check whether you likely qualify, then fill the form from your own answers." width="100%">
 </p>
 <!-- visual:end -->
 
